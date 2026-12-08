@@ -8,7 +8,7 @@ A simple, free blood sugar tracking app built for diabetics who want an easy way
 - Keep the experience simple and ad-free
   
 ## Status
-🚧 Currently in development as a learning project.
+🚧 Currently in development as a learning project. 🚧
 
 ## Disclaimer
 This project is a personal blood sugar tracking tool and is not a certified medical device, medical application, or healthcare service.
