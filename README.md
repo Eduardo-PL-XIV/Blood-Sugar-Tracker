@@ -1,4 +1,4 @@
-Blood Sugar Tracker
+#Blood Sugar Tracker
 A simple, free blood sugar tracking app built for diabetics who want an easy way to log and monitor glucose readings without ads, subscriptions, or paper logs.
 
 Goals
